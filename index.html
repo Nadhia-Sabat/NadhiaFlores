@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Nadhia</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #4CAF50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    header p {
+      margin: 5px 0 0;
+      font-size: 1.1rem;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      border-bottom: 2px solid #4CAF50;
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+
+    .projetos {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #4CAF50;
+    }
+
+    button {
+      background: #4CAF50;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      margin-top: 20px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background: #45a049;
+    }
+
+    #contato {
+      display: none;
+      margin-top: 15px;
+      padding: 10px;
+      background: #e8f5e9;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Nadhia Regiane</h1>
+    <p>Desenvolvedora Front-End | HTML • CSS • JavaScript</p>
+  </header>
+
+  <section>
+    <h2>Sobre mim</h2>
+    <p>
+      Sou desenvolvedora web em início de carreira, apaixonada por criar sites modernos, responsivos e fáceis de usar.
+      Tenho experiência sólida em <strong>HTML5 e CSS3</strong>, e conhecimento básico em <strong>JavaScript</strong>.
+      Meu foco é entregar soluções funcionais e visualmente agradáveis.
+    </p>
+  </section>
+
+  <section>
+    <h2>Projetos</h2>
+    <div class="projetos">
+      <div class="card">
+        <h3>Landing Page Responsiva</h3>
+        <p>Site moderno e adaptado para desktop e celular.</p>
+        <a href="https://github.com/Nadhia-Sabat/starbucks1-02.05.git" target="_blank">Ver projeto</a>
+      </div>
+      <div class="card">
+        <h3>Correção de Bugs</h3>
+        <p>Melhoria de código e ajustes de compatibilidade.</p>
+        <a href="#" target="_blank">Ver projeto</a>
+      </div>
+      <div class="card">
+        <h3>Componentes Interativos</h3>
+        <p>Botões, menus e animações com HTML + CSS + JS.</p>
+        <a href="https://github.com/Nadhia-Sabat/Project-JS-1-De-Junho" target="_blank">Ver projeto</a>
+      </div>
+      <div class="card">
+        <h3>Portfólio Online</h3>
+        <p>Desenvolvimento de páginas pessoais ou profissionais.</p>
+        <a href="#" target="_blank">Ver projeto</a>
+      </div>
+      <div class="card">
+        <h3>E-commerce Simples</h3>
+        <p>Loja virtual básica com carrinho de compras e catálogo de produtos.</p>
+        <a href="#" target="_blank">Ver projeto</a>
+      </div>
+      
+      <div class="card">
+        <h3>Formulários Funcionais</h3>
+        <p>Formulários de contato integrados e validados com HTML, CSS e JavaScript.</p>
+        <a href="#" target="_blank">Ver projeto</a>
+      </div>
+      
+      <div class="card">
+        <h3>Sites Institucionais</h3>
+        <p>Criação de páginas profissionais para empresas, escolas e ONGs.</p>
+        <a href="#" target="_blank">Ver projeto</a>
+      </div>
+      
+      <div class="card">
+        <h3>Otimização de Código</h3>
+        <p>Melhorias de performance, compatibilidade e organização do site.</p>
+        <a href="#" target="_blank">Ver projeto</a>
+      </div>
+      
+      <div class="card">
+        <h3>Design Responsivo Avançado</h3>
+        <p>Ajustes extras para garantir a melhor experiência em tablets e celulares.</p>
+        <a href="https://github.com/Nadhia-Sabat/easy-shopping" target="_blank">Ver projeto</a>
+      </div>
+
+      
+
+    </div>
+  </section>
+
+  <section>
+    <h2>Contato</h2>
+    <button onclick="mostrarContato()">Mostrar contato</button>
+    <div id="contato">
+      <p>📧 Email:  <a href="mailto:20nsabat@gmail.com?subject=Contato%20via%20site&body=Olá%20Nadhia,">
+        20nsabat@gmail.com
+      </a>
+      </p>
+      <p>🔗 LinkedIn: <a href="https://www.linkedin.com/in/nadhiasabat" target="_blank">www.linkedin.com/in/nadhiasabat</a></p>
+    </div>
+  </section>
+
+  <script>
+    function mostrarContato() {
+      const contato = document.getElementById("contato");
+      if (contato.style.display === "none") {
+        contato.style.display = "block";
+      } else {
+        contato.style.display = "none";
+      }
+    }
+  </script>
+</body>
+</html>
